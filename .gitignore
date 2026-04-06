@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+**/.ipynb_checkpoints/
+data/
+preview_images/
+original_zipped_deliveries/
+unzipped_deliveries/
+outputs/
+*.csv
+*.tif
+*.geojson
+credentials.json
+.env
+.DS_Store
